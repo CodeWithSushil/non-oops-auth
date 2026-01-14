@@ -22,7 +22,7 @@ require_once($filePath);
 } else if($method === "GET" && $uri === "/logout") {
   require_once($file);
 }else {
-  throw new Exception("404 - Page not found");
+  throw new Exception("404 - Page not found", $uri);
 }
 
 /*
